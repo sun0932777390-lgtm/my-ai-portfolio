@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30+大學慈濟開心志工｜AI LINE 貼圖創作心得</title>
+<meta name="description" content="工程師退休的開心環保志工，用 AI 做出自己的 LINE 貼圖。看看會動的貼圖，也讀一讀創作的心得。">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+<style>
+:root{--bg:#FAF7F0;--card:#fff;--ink:#1F2A24;--mute:#44554B;--g:#2E7D4F;--gs:#DDEEE2;--o:#B85A00;--o2:#F28C28;--sky:#DCEEF7;--line:#D8D2C2;--on:#fff;
+--serif:"Noto Serif TC","Songti TC","PMingLiU","Source Han Serif TC",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",sans-serif}
+:root[data-theme=dark]{--bg:#121A16;--card:#1C2822;--ink:#F1EEE4;--mute:#B9C6BD;--g:#7FD1A0;--gs:#22372B;--o:#FFB067;--o2:#FFB067;--sky:#1D3340;--line:#33463B;--on:#0E1511}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121A16;--card:#1C2822;--ink:#F1EEE4;--mute:#B9C6BD;--g:#7FD1A0;--gs:#22372B;--o:#FFB067;--o2:#FFB067;--sky:#1D3340;--line:#33463B;--on:#0E1511}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 21px/1.9 var(--sans);-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--o2);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:8px;top:-80px;background:var(--g);color:var(--on);padding:14px 20px;z-index:99;border-radius:8px}
+.skip:focus{top:8px}
+/* nav */
+header.nav{position:fixed;inset:0 0 auto 0;height:68px;z-index:50;display:flex;align-items:center;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--line)}
+.nav nav{flex:1;min-width:0;overflow-x:auto;display:flex;gap:4px;padding:0 8px;scrollbar-width:none}
+.nav nav::-webkit-scrollbar{display:none}
+.nav nav a{flex:none;min-height:56px;display:flex;align-items:center;padding:0 16px;text-decoration:none;font-weight:700;font-size:19px;border-radius:12px;white-space:nowrap}
+.nav nav a[aria-current=true]{background:var(--g);color:var(--on)}
+.theme{flex:none;min-height:56px;margin:0 8px;padding:0 14px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:700 18px var(--sans);cursor:pointer}
+/* generic */
+section{padding:56px 20px;max-width:1040px;margin:0 auto}
+.wrap{max-width:38em;margin:0 auto}
+.tag{display:inline-block;background:var(--gs);color:var(--g);font-weight:700;font-size:18px;line-height:1;padding:10px 16px;border-radius:99px}
+h1,h2{font-family:var(--serif);font-weight:900;line-height:1.3;margin:.4em 0 .2em}
+h2{font-size:clamp(36px,7vw,56px)}
+h3{font-family:var(--serif);font-size:28px;margin:1.6em 0 .2em}
+.sub{font-family:var(--serif);font-size:24px;color:var(--o);margin:0 0 1em;font-weight:600}
+p{margin:0 0 1.1em}
+.quote{font-family:var(--serif);font-weight:600;font-size:clamp(26px,5vw,34px);line-height:1.6;border-left:8px solid var(--o2);padding:6px 0 6px 20px;margin:1.4em 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:14px;background:var(--g);color:var(--on);font:700 21px var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--g)}
+.next{margin-top:2em;display:flex;flex-wrap:wrap;gap:14px}
+/* hero */
+#top{min-height:100svh;display:grid;align-items:center;gap:20px;padding-top:100px;max-width:1040px}
+@media(min-width:860px){#top{grid-template-columns:1.1fr .9fr}}
+.stage{order:-1;position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:420px;width:100%;margin:0 auto;background:radial-gradient(circle,var(--sky) 0 60%,transparent 61%)}
+.stage img{width:84%}
+@media(min-width:860px){.stage{order:0}}
+.name{font-size:clamp(38px,8vw,64px)}
+.intro{white-space:pre-line;font-size:23px;color:var(--mute)}
+.main-q{font-family:var(--serif);font-weight:600;font-size:clamp(26px,5vw,34px);line-height:1.6;margin:1em 0}
+.hint{color:var(--mute);font-size:19px}
+/* photos */
+.pairs{display:grid;gap:28px;margin:1.6em 0 2em}
+@media(min-width:700px){.pairs{grid-template-columns:1fr 1fr}}
+.pair{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px;margin:0}
+.ph{width:100%;border-radius:10px;background-color:var(--gs);background-repeat:no-repeat}
+.ph.a{aspect-ratio:1773/1500;object-fit:cover;object-position:top}
+.ph.c{aspect-ratio:1449/2250;object-fit:cover;object-position:top}
+.ph.b{aspect-ratio:3/4;background-size:200% auto;background-position:100% 100%}
+.ph.d{aspect-ratio:355/318;background-size:312% auto;background-position:85.3% 79.6%;max-width:420px}
+.pair figcaption{padding:10px 6px 0;font-weight:500}
+.pair .sbtn{display:flex;align-items:center;gap:12px;width:100%;min-height:96px;margin-top:10px;background:var(--sky);border:0;border-radius:12px;color:var(--ink);font:500 19px var(--sans);cursor:pointer;padding:6px 12px}
+.pair .sbtn img{width:84px;height:84px;object-fit:contain}
+.shot{margin:1.4em 0}
+.shot figcaption{margin-top:8px;color:var(--mute)}
+/* gallery */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:1em 0 2em}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:200px;padding:12px;background:var(--card);border:2px solid var(--line);border-radius:18px;color:var(--ink);font:700 19px var(--sans);cursor:pointer}
+.tile:hover{border-color:var(--g)}
+.tile img,.tile .play{width:100%;aspect-ratio:1;object-fit:contain}
+.tile .play{display:grid;place-items:center;background:var(--sky);border-radius:12px;font-weight:500}
+/* viewer */
+dialog{border:0;padding:0;border-radius:22px;background:var(--card);color:var(--ink);width:min(560px,94vw);max-height:94svh}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.vbox{padding:16px;display:grid;gap:10px;text-align:center}
+.vbox img{margin:0 auto;max-height:50svh;object-fit:contain;background:var(--sky);border-radius:14px;width:100%;aspect-ratio:1}
+.vbox p{margin:0;font-weight:700}
+.vb{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.vb .btn{flex:1 1 120px;padding:0 12px}
+footer{text-align:center;padding:40px 20px 80px;color:var(--mute);font-size:19px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="nav">
+  <nav id="menu" aria-label="章節選單"></nav>
+  <button class="theme" id="theme" type="button"></button>
+</header>
+
+<section id="top" aria-labelledby="name">
+  <div class="stage"><img id="heroImg" width="480" height="480" alt="戴安全帽與口罩的貼圖人物，握拳加油"></div>
+  <div>
+    <span class="tag">AI LINE 貼圖創作心得</span>
+    <h1 class="name" id="name">30+大學慈濟開心志工</h1>
+    <p class="intro">工程師退休 開心環保志工  每天開心做利他的事</p>
+    <p class="main-q">我想我的作品就是要讓大家開心！讓大家能夠開心過每一天，看到我的貼圖就是開心。</p>
+    <div class="next"><a class="btn" href="#why">開始看展</a><button class="btn alt" id="again" type="button">再看一次</button></div>
+    <p class="hint">往下滑動，慢慢看</p>
+  </div>
+</section>
+
+<main id="main"></main>
+<footer>30+大學慈濟開心志工　AI LINE 貼圖創作心得<br><a class="btn alt" href="#top">回到最上面</a></footer>
+
+<dialog id="viewer" aria-label="貼圖大圖">
+  <div class="vbox">
+    <img id="vimg" alt="">
+    <p id="vname"></p>
+    <p id="vcount" aria-live="polite"></p>
+    <div class="vb">
+      <button class="btn alt" id="prev" type="button">上一個</button>
+      <button class="btn" id="replay" type="button">再播一次</button>
+      <button class="btn alt" id="nextS" type="button">下一個</button>
+      <button class="btn alt" id="close" type="button">關閉</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+/* ===== 資料（新增作品或段落，只要改這裡） ===== */
+const NAME="30+大學慈濟開心志工";
+const ANIM=[
+ {f:"00_封面__1_.png",n:"握拳加油",alt:"戴安全帽與口罩的貼圖人物，握拳加油"},
+ {f:"01__2_.png",n:"放彩帶",alt:"貼圖人物拿著彩帶筒慶祝"},
+ {f:"03__3_.png",n:"握拳歡呼",alt:"貼圖人物雙手握拳歡呼"},
+ {f:"04__3_.png",n:"比讚",alt:"貼圖人物豎起大拇指比讚"},
+ {f:"05__3_.png",n:"OK",alt:"貼圖人物比出 OK 手勢"},
+ {f:"04__2_.png",n:"張開雙臂 1",alt:"貼圖人物張開雙臂"},
+ {f:"06__2_.png",n:"張開雙臂 2",alt:"貼圖人物張開雙臂"},
+ {f:"07__2_.png",n:"張開雙臂 3",alt:"貼圖人物張開雙臂"},
+ {f:"05__2_.png",n:"雙手合十「讚！」",alt:"貼圖人物雙手合十，旁邊寫著「讚！」"}
+].map(s=>({...s,a:1}));
+const STAT=[
+ {f:"03__1_.png",n:"衝",alt:"Q 版貼圖人物向前奔跑，旁邊寫著「衝」"},
+ {f:"05__1_.png",n:"哈哈哈",alt:"Q 版貼圖人物大笑，旁邊寫著「哈哈哈」"},
+ {f:"06__1_.png",n:"3Q",alt:"Q 版貼圖人物比讚，旁邊寫著「3Q」"},
+ {f:"07__1_.png",n:"晚安",alt:"Q 版貼圖人物蓋著被子睡覺，旁邊寫著「晚安」"}
+].map(s=>({...s,a:0}));
+const ALL=[...ANIM,...STAT];
+const idx=f=>ALL.findIndex(s=>s.f===f);
+const PAIRS=[
+ {p:"973505_0.jpg",c:"a",alt:"戴安全帽的志工站在滿載回收物的藍色小貨車前，雙手比讚",cap:"站在滿載回收物的小貨車前，雙手比讚",s:"04__3_.png"},
+ {p:"973504_0.jpg",c:"a",alt:"戴安全帽與口罩的志工站在滿載回收物的小貨車前，雙手比讚",cap:"戴上口罩，一樣比讚",s:"06__1_.png"},
+ {p:"996005.jpg",c:"b",alt:"戴安全帽與口罩的志工身體後傾，拉緊繩子綁牢貨車上的回收物",cap:"拉緊繩子，綁牢滿車的回收物",s:"03__1_.png"},
+ {p:"996009.jpg",c:"c",alt:"兩位戴安全帽與口罩的志工在大太陽下一起推著載滿回收物的貨車",cap:"兩個人一起使力推車",s:"03__3_.png"}
+];
+const CH=[
+ {id:"why",tag:"01｜WHY",title:"創作初心",sub:"",
+  paras:["想活到老學到老學習AI怎麼應用",
+   "因為我喜歡做環保愛護地球，所以用我的做環保照片生成，希望別人看到我的貼圖，會聯想到愛護地球給子子孫孫一個乾淨的地球，大家一起注意環保愛地球。",
+   "我在慈濟的團體裡，我學習到情緒管控非常重要，所以一定要天天保持開心，無論你碰到順境或是逆境，一定要穩定情緒保持開心的心情去做每一件事情過每一天",
+   "我想傳遞感恩、開心、祝福的心情，帶點每一個人天天開心。"],
+  quote:"…無論你碰到順境或是逆境，一定要穩定情緒保持開心的心情去做每一件事情過每一天",pairs:true},
+ {id:"stickers",gallery:true,tag:"作品",title:"開心貼圖展",
+  open:"我就是喜歡開心的那一張動態影片，和圖像就是喜歡帶給大家開心！"},
+ {id:"how",tag:"02｜HOW",title:"創作歷程",sub:"從一個想法到一組會動的貼圖。",
+  paras:["因為讀書時期沒有學習到電腦，現在68歲了要開始學習一些電腦的技能的反應不夠快，然後不懂英文所以學習上會有一些困難，很開心有老師、助教、同學耐心的教導，雖然有一點壓力但也很開心！",
+   "因為退休後幾乎吧自己的時間都排滿工作，就是熱心於服務做利他的工作，所以在學習上的時間會縮短，深刻的印象是老師特地為我們加強補課，很感恩老師的耐心與用心！無限的感恩！",
+   "要突破的事情就是熟悉電腦、熟悉AI的應用。"],
+  quote:"…很感恩老師的耐心與用心！無限的感恩！",
+  shot:{cap:"手機上，我做的貼圖",alt:"手機畫面，顯示用 LINE 拍貼製作的一排貼圖"}},
+ {id:"growth",tag:"03｜GROWTH",title:"學習與成長",sub:"從不熟悉到完成作品，我學會了什麼？",
+  paras:["開心老師讓我們認識這些功能，讓自己呢做成自己的產品，就是感恩開心！",
+   "這些都是老師及助教的協助完成的！就是感恩開心",
+   "科技的進步很難以想像AI能協助我們做的那麼多的工作分析生成，這就是AI的超強能力！",
+   "我想我的作品就是要讓大家開心！讓大家能夠開心過每一天，看到我的貼圖就是開心。",
+   "我會好好運用AI的能力，讓大家認識愛護地球守護地球的重要，更能進一步的愛護地球做環保！"],
+  quoteIdx:4},
+ {id:"story",tag:"04｜STORY",title:"分享與感動",sub:"當貼圖走進生活，發生了什麼故事？",
+  paras:["感恩開心老師還有助教協同學的協助，讓我成長 學習AI。",
+   "分享給老婆時，老婆很開心很感動，68歲也可以學習AI！",
+   "兒子、女兒也非常的驚訝，爸爸去學習AI！",
+   "老婆、兒子、女兒都非常認同好開心的學習！",
+   "人類的進步是不可思議，從無到有然後能快速精密的，把你想要的東西呈現出來，真的太厲害了！"],
+  quote:"…68歲也可以學習AI！",closing:true}
+];
+const MAINQ="我想我的作品就是要讓大家開心！讓大家能夠開心過每一天，看到我的貼圖就是開心。";
+
+/* ===== 工具 ===== */
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const A=f=>"assets/"+encodeURI(f);
+const $=s=>document.querySelector(s);
+let seq=0;
+const fresh=f=>A(f)+"?r="+(++seq);
+
+/* 主題 */
+const root=document.documentElement,tb=$("#theme");
+const dark=()=>root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+const lab=()=>{tb.textContent=dark()?"明亮模式":"深色模式"};
+try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
+lab();
+tb.onclick=()=>{const t=dark()?"light":"dark";root.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}lab()};
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",lab);
+
+/* 選單 */
+const NAV=[["top","首頁"],["why","創作初心"],["stickers","貼圖展"],["how","創作歷程"],["growth","學習與成長"],["story","分享與感動"]];
+$("#menu").innerHTML=NAV.map(([id,t])=>`<a href="#${id}">${t}</a>`).join("");
+
+/* 首頁貼圖 */
+const hero=$("#heroImg");
+hero.src=RM?A("06__1_.png"):A("00_封面__1_.png");
+if(RM)hero.alt="Q 版貼圖人物比讚，旁邊寫著「3Q」";
+$("#again").onclick=()=>{if(RM){openV(idx("00_封面__1_.png"));return}hero.removeAttribute("src");requestAnimationFrame(()=>hero.src=fresh("00_封面__1_.png"))};
+
+/* 圖片 */
+function photo(p){
+  if(p.c==="b")return `<div class="ph b" role="img" aria-label="${p.alt}" style="background-image:url('${A(p.p)}')"></div>`;
+  return `<img class="ph ${p.c}" src="${A(p.p)}" alt="${p.alt}" loading="lazy">`;
+}
+function sticker(s){
+  const i=idx(s.f);
+  return RM&&s.a?`<span class="play">點一下播放</span>`:`<img src="${A(s.f)}" alt="${s.alt}" loading="lazy">`;
+}
+
+/* 章節 */
+const main=$("#main");
+main.innerHTML=CH.map((c,k)=>{
+  const nx=CH[k+1];
+  let h=`<section id="${c.id}" aria-labelledby="h-${c.id}"><div class="wrap"><span class="tag">${c.tag}</span><h2 id="h-${c.id}">${c.title}</h2>`;
+  if(c.sub)h+=`<p class="sub">${c.sub}</p>`;
+  if(c.gallery){
+    h+=`<p class="quote">${c.open}</p>${RM?`<p class="hint">已開啟減少動態效果，點一下貼圖才會播放</p>`:""}</div>`;
+    h+=`<h3 class="wrap" style="margin-inline:auto">會動的貼圖（${ANIM.length} 個）</h3><p class="wrap hint" style="margin-inline:auto">點一下貼圖，看它動起來</p><div class="grid">${ANIM.map(t=>tile(t)).join("")}</div>`;
+    h+=`<h3 class="wrap" style="margin-inline:auto">靜態貼圖（${STAT.length} 個）</h3><p class="wrap hint" style="margin-inline:auto">點一下看大圖</p><div class="grid">${STAT.map(t=>tile(t)).join("")}</div><div class="wrap">`;
+  }else{
+    if(c.pairs){
+      h+=`<h3>工作中的我，貼圖裡的我</h3><div class="pairs">${PAIRS.map(p=>{const s=ALL[idx(p.s)];return `<figure class="pair">${photo(p)}<figcaption>${p.cap}</figcaption><button class="sbtn" type="button" data-i="${idx(p.s)}" aria-label="看大圖：${s.n}，貼圖">${sticker(s)}<span>貼圖：${s.n}</span></button></figure>`}).join("")}</div>`;
+    }
+    h+=c.paras.map((t,i)=>i===c.quoteIdx?`<p class="quote">${t}</p>`:`<p>${t}</p>`).join("");
+    if(c.quote)h=h.replace(/$/,"")+`<p class="quote">${c.quote}</p>`;
+    if(c.shot)h+=`<figure class="shot"><div class="ph d" role="img" aria-label="${c.shot.alt}" style="background-image:url('${A("1021起_蔡和達_01.jpg")}')"></div><figcaption>${c.shot.cap}</figcaption></figure>`;
+    if(c.closing)h+=`<p class="main-q">${MAINQ}</p>`;
+  }
+  h+=`<div class="next">${nx?`<a class="btn" href="#${nx.id}">下一章：${nx.title}</a>`:`<a class="btn" href="#top">回到首頁</a>`}</div></div></section>`;
+  return h;
+}).join("");
+function tile(t){return `<button class="tile" type="button" data-i="${idx(t.f)}" aria-label="第 ${idx(t.f)+1} 個貼圖：${t.n}，點一下放大">${sticker(t)}<span>${t.n}</span></button>`}
+main.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)openV(+b.dataset.i)});
+
+/* 放大視窗 */
+const dlg=$("#viewer"),vimg=$("#vimg");let cur=0;
+function show(i){
+  cur=(i+ALL.length)%ALL.length;const s=ALL[cur];
+  vimg.src=s.a?fresh(s.f):A(s.f);vimg.alt=s.alt;
+  $("#vname").textContent=s.n;
+  $("#vcount").textContent=`第 ${cur+1} 個，共 ${ALL.length} 個`;
+  $("#replay").hidden=!s.a;
+}
+function openV(i){show(i);if(!dlg.open)dlg.showModal()}
+function replay(){const s=ALL[cur];if(!s.a)return;vimg.removeAttribute("src");requestAnimationFrame(()=>vimg.src=fresh(s.f))}
+$("#prev").onclick=()=>show(cur-1);
+$("#nextS").onclick=()=>show(cur+1);
+$("#replay").onclick=replay;
+$("#close").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+
+/* 目前章節標示 */
+const links=[...document.querySelectorAll("#menu a")];
+const io=new IntersectionObserver(es=>es.forEach(en=>{
+  if(!en.isIntersecting)return;
+  links.forEach(a=>{const on=a.getAttribute("href")==="#"+en.target.id;a.toggleAttribute("aria-current",on);if(on){a.setAttribute("aria-current","true");a.scrollIntoView({inline:"center",block:"nearest"})}else a.removeAttribute("aria-current")});
+}),{rootMargin:"-40% 0px -55% 0px"});
+NAV.forEach(([id])=>io.observe(document.getElementById(id)));
+</script>
+</body>
+</html>
